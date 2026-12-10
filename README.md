@@ -1,26 +1,27 @@
 # Hi, I'm Mohammad Ajaz Shah 👋
 
-### Full Stack AI Engineer | MERN Stack | TypeScript | Next.js
+### Full Stack AI Engineer | MERN Stack | TypeScript | Next.js | AI
 
-I'm a passionate **Full Stack AI Engineer** focused on building scalable, high-performance, and intelligent web applications. I specialize in the **MERN Stack, TypeScript, Next.js, and AI-powered application development**.
+I am a **Full Stack AI Engineer** passionate about building scalable, high-performance, and intelligent applications. I specialize in developing modern web applications using the **MERN Stack, TypeScript, Next.js, and AI technologies**.
 
-I enjoy solving real-world problems through clean code, scalable architecture, efficient backend systems, and modern AI technologies. My goal is to build impactful products that combine great engineering with exceptional user experiences.
+I enjoy transforming complex problems into practical software solutions through clean code, scalable architecture, efficient backend systems, and AI-powered workflows.
 
-- 🚀 Building scalable full-stack web applications.
-- 💻 Working with MERN Stack, TypeScript, and Next.js.
-- 🤖 Building AI-powered applications and intelligent workflows.
-- ⚙️ Interested in system design, backend architecture, and performance optimization.
-- 📚 Continuously learning and exploring emerging technologies.
-- 🎯 Focused on becoming an exceptional software engineer.
+- 🚀 Building scalable and production-oriented full-stack applications.
+- 💻 Developing modern applications using React, Next.js, Node.js, and TypeScript.
+- 🤖 Exploring AI, LLMs, and multi-agent application development.
+- ⚙️ Interested in system design, backend engineering, and performance optimization.
+- 🔄 Building real-time applications and asynchronous backend workflows.
+- 🎯 Constantly learning, building, and improving as an engineer.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Frontend Development
 
@@ -35,20 +36,28 @@ I enjoy solving real-world problems through clean code, scalable architecture, e
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
 
-### Databases & Caching
+### Databases & Background Processing
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-E34F26?style=for-the-badge)
 
-### AI & Automation
+### AI & Intelligent Applications
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AI Development](https://img.shields.io/badge/AI_Development-8A2BE2?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Multi Agent AI](https://img.shields.io/badge/Multi--Agent_AI-8A2BE2?style=for-the-badge)
 
-### Tools & Technologies
+### Payments & Integrations
+
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -57,54 +66,90 @@ I enjoy solving real-world problems through clean code, scalable architecture, e
 
 ---
 
-## 💡 Core Areas of Expertise
+## 💡 Areas of Expertise
 
 - **Full Stack Development:** End-to-end web application development using MERN and Next.js.
-- **Backend Engineering:** REST APIs, JWT authentication, authorization, and scalable server-side architecture.
-- **Database Management:** Database design, data modeling, caching, and query optimization.
-- **Real-Time Applications:** WebSockets, Socket.IO, and event-driven systems.
-- **Background Processing:** Redis, BullMQ, and asynchronous job processing.
-- **AI Integration:** LLM APIs, AI-powered features, and intelligent application workflows.
-- **System Design:** Scalable architecture, performance optimization, and maintainable codebases.
+- **Backend Engineering:** REST APIs, authentication, authorization, and scalable server-side architecture.
+- **Database Engineering:** Data modeling, database optimization, and caching strategies.
+- **Real-Time Systems:** WebSockets, Socket.IO, and real-time event-driven applications.
+- **Background Processing:** Redis, BullMQ, recurring jobs, and asynchronous workflows.
+- **AI Engineering:** LLM integration, AI-powered applications, and multi-agent systems.
+- **System Design:** Scalable architecture, maintainable codebases, and performance optimization.
+- **Third-Party Integrations:** Payment gateways, cloud services, and external APIs.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| Personal Finance Management | Financial management, recurring transactions, and automated reports. | MERN, Redis, BullMQ |
-| Food Delivery Platform | Real-time order tracking, delivery management, and GPS-based rider tracking. | MERN, Socket.IO, Google Maps |
-| Full Stack Application | Scalable full-stack application with modern authentication and backend architecture. | Next.js, TypeScript |
-| AI-Powered Application | Intelligent application integrating AI-powered workflows. | TypeScript, Next.js, AI APIs |
+### 1. AI Finance Platform
 
-> Explore my repositories to discover more projects, experiments, and implementations.
+[![Repository](https://img.shields.io/badge/GitHub-AIFinancePlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/AIFinancePlatform)
+
+A financial management platform focused on transaction management, recurring payments, subscriptions, and automated financial reporting.
+
+**Key Features:**
+- Recurring transaction management.
+- Automated financial report generation.
+- Secure JWT-based authentication.
+- Subscription and payment integration.
+- Background job processing and cloud-based file storage.
+
+**Tech Stack:** MERN, Redis, BullMQ, JWT, Stripe.
+
+### 2. Food Delivery Platform
+
+[![Repository](https://img.shields.io/badge/GitHub-FoodDeliveryPlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/FoodDeliveryPlatform)
+
+A full-stack food delivery application designed to streamline ordering, payment processing, and real-time delivery management.
+
+**Key Features:**
+- Real-time order tracking.
+- Delivery management and rider tracking.
+- GPS-based location tracking.
+- Real-time communication using WebSockets.
+- Secure online payment integration.
+
+**Tech Stack:** MERN, TypeScript, Socket.IO, Redis, Google Maps API, Razorpay / Stripe.
+
+### 3. Nexora – Multi-Agent AI Platform
+
+[![Repository](https://img.shields.io/badge/GitHub-Nexora--Multi--Agent--AI--Platform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/Nexora-Multi-Agent-AI-Platform)
+
+An AI-focused project exploring multi-agent architecture and intelligent AI-powered workflows.
+
+**Focus Areas:**
+- Multi-agent AI architecture.
+- Intelligent task orchestration.
+- AI-powered application development.
+- Python-based development environment.
+
+**Tech Stack:** Python, Multi-Agent AI.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammadajazshah&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadajazshah&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
-
----
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10)
+![GitHub Streak](https://streak-stats.demolab.com?user=mohammadajazshah&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🌐 Let's Connect
+## 🏆 GitHub Achievements
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring exciting software engineering opportunities.
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=mohammadajazshah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+---
+
+## 🌐 Connect With Me
+
+I'm always open to connecting with developers, collaborating on innovative projects, sharing knowledge, and exploring exciting software engineering opportunities.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdyejajsah/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ajaz-shah.vercel.app/)
 
 ---
 
@@ -112,12 +157,12 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 > "Great software isn't just written. It's engineered, optimized, and continuously improved."
 
-**Keep Learning. Keep Building. Keep Growing.** 🚀
+**Keep Learning. Keep Building. Keep Innovating.** 🚀
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blueviolet&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=mohammadajazshah&label=Profile%20Views&color=blueviolet&style=flat)
 
 <p align="center">
-  ⭐ Building. Learning. Innovating.
+  <b>Building the Future, One Line of Code at a Time.</b>
 </p>
