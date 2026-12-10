@@ -2,14 +2,14 @@
 
 ### Full Stack AI Engineer | MERN Stack | TypeScript | Next.js | AI
 
-I am a **Full Stack AI Engineer** passionate about building scalable, high-performance, and intelligent applications. I specialize in developing modern web applications using the **MERN Stack, TypeScript, Next.js, and AI technologies**.
+I am a **Full Stack AI Engineer** passionate about building scalable, high-performance, and intelligent applications. I specialise in developing modern web applications using the **MERN Stack, TypeScript, Next.js, and AI technologies**.
 
 I enjoy transforming complex problems into practical software solutions through clean code, scalable architecture, efficient backend systems, and AI-powered workflows.
 
 - 🚀 Building scalable and production-oriented full-stack applications.
 - 💻 Developing modern applications using React, Next.js, Node.js, and TypeScript.
 - 🤖 Exploring AI, LLMs, and multi-agent application development.
-- ⚙️ Interested in system design, backend engineering, and performance optimization.
+- ⚙️ Interested in system design, backend engineering, and performance optimisation.
 - 🔄 Building real-time applications and asynchronous backend workflows.
 - 🎯 Constantly learning, building, and improving as an engineer.
 
@@ -84,7 +84,7 @@ I enjoy transforming complex problems into practical software solutions through 
 
 ### 1. AI Finance Platform
 
-[![GitHub](https://img.shields.io/badge/View_Repository-AIFinancePlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/AIFinancePlatform)
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah/AIFinancePlatform)
 
 A financial management platform focused on transaction management, recurring payments, subscriptions, and automated financial reporting.
 
@@ -99,7 +99,7 @@ A financial management platform focused on transaction management, recurring pay
 
 ### 2. Food Delivery Platform
 
-[![GitHub](https://img.shields.io/badge/View_Repository-FoodDeliveryPlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/FoodDeliveryPlatform)
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah/FoodDeliveryPlatform)
 
 A full-stack food delivery application designed to streamline ordering, payment processing, and real-time delivery management.
 
@@ -114,7 +114,7 @@ A full-stack food delivery application designed to streamline ordering, payment 
 
 ### 3. Nexora – Multi-Agent AI Platform
 
-[![GitHub](https://img.shields.io/badge/View_Repository-Nexora-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/Nexora-Multi-Agent-AI-Platform)
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah/Nexora-Multi-Agent-AI-Platform)
 
 An AI-focused project exploring multi-agent architecture and intelligent AI-powered workflows.
 
@@ -132,25 +132,25 @@ An AI-focused project exploring multi-agent architecture and intelligent AI-powe
 
 ![GitHub Contribution Graph](https://ghchart.rshah.org/409ba5/mohammadajazshah)
 
-<p align="center">
-  Every contribution counts. Keep building every day! 🚀
-</p>
+[![View Full Contribution Activity](https://img.shields.io/badge/VIEW_FULL_CONTRIBUTION_ACTIVITY-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah)
+
+Explore my GitHub profile to see daily contributions, contribution counts, previous years, and activity history.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammadajazshah&show_icons=true&theme=tokyonight&hide_border=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammadajazshah&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/mohammadajazshah)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadajazshah&layout=compact&theme=tokyonight&hide_border=true)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadajazshah&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/mohammadajazshah)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=mohammadajazshah&theme=tokyonight&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=mohammadajazshah&theme=tokyonight&hide_border=true)](https://github.com/mohammadajazshah)
 
 ---
 
 ## 🏆 GitHub Achievements
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=mohammadajazshah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=mohammadajazshah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10)](https://github.com/mohammadajazshah)
 
 ---
 
@@ -159,21 +159,19 @@ An AI-focused project exploring multi-agent architecture and intelligent AI-powe
 I'm always open to connecting with developers, collaborating on innovative projects, sharing knowledge, and exploring exciting software engineering opportunities.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdyejajsah/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ajaz-shah.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ajaz-shah.vercel.app/)
 
 ---
 
 ## 💭 Developer Mindset
 
-> "Great software isn't just written. It's engineered, optimized, and continuously improved."
+> "Great software isn't just written. It's engineered, optimised, and continuously improved."
 
 **Keep Learning. Keep Building. Keep Innovating.** 🚀
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=mohammadajazshah&label=Profile%20Views&color=blueviolet&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=mohammadajazshah&label=PROFILE+VIEWS&color=blueviolet&style=flat)
 
 **Building the Future, One Line of Code at a Time.**
