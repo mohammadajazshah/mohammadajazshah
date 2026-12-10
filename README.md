@@ -36,7 +36,7 @@ I enjoy transforming complex problems into practical software solutions through 
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
 
 ### Databases & Background Processing
@@ -49,7 +49,8 @@ I enjoy transforming complex problems into practical software solutions through 
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Multi Agent AI](https://img.shields.io/badge/Multi--Agent_AI-8A2BE2?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge)
+![Multi-Agent AI](https://img.shields.io/badge/Multi--Agent_AI-6A5ACD?style=for-the-badge)
 
 ### Payments & Integrations
 
@@ -83,7 +84,7 @@ I enjoy transforming complex problems into practical software solutions through 
 
 ### 1. AI Finance Platform
 
-[![Repository](https://img.shields.io/badge/GitHub-AIFinancePlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/AIFinancePlatform)
+[![GitHub](https://img.shields.io/badge/View_Repository-AIFinancePlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/AIFinancePlatform)
 
 A financial management platform focused on transaction management, recurring payments, subscriptions, and automated financial reporting.
 
@@ -98,7 +99,7 @@ A financial management platform focused on transaction management, recurring pay
 
 ### 2. Food Delivery Platform
 
-[![Repository](https://img.shields.io/badge/GitHub-FoodDeliveryPlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/FoodDeliveryPlatform)
+[![GitHub](https://img.shields.io/badge/View_Repository-FoodDeliveryPlatform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/FoodDeliveryPlatform)
 
 A full-stack food delivery application designed to streamline ordering, payment processing, and real-time delivery management.
 
@@ -113,7 +114,7 @@ A full-stack food delivery application designed to streamline ordering, payment 
 
 ### 3. Nexora – Multi-Agent AI Platform
 
-[![Repository](https://img.shields.io/badge/GitHub-Nexora--Multi--Agent--AI--Platform-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/Nexora-Multi-Agent-AI-Platform)
+[![GitHub](https://img.shields.io/badge/View_Repository-Nexora-181717?style=for-the-badge&logo=github)](https://github.com/mohammadajazshah/Nexora-Multi-Agent-AI-Platform)
 
 An AI-focused project exploring multi-agent architecture and intelligent AI-powered workflows.
 
@@ -124,6 +125,16 @@ An AI-focused project exploring multi-agent architecture and intelligent AI-powe
 - Python-based development environment.
 
 **Tech Stack:** Python, Multi-Agent AI.
+
+---
+
+## 📅 GitHub Contribution Activity
+
+![GitHub Contribution Graph](https://ghchart.rshah.org/409ba5/mohammadajazshah)
+
+<p align="center">
+  Every contribution counts. Keep building every day! 🚀
+</p>
 
 ---
 
@@ -148,7 +159,9 @@ An AI-focused project exploring multi-agent architecture and intelligent AI-powe
 I'm always open to connecting with developers, collaborating on innovative projects, sharing knowledge, and exploring exciting software engineering opportunities.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadajazshah)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdyejajsah/)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ajaz-shah.vercel.app/)
 
 ---
@@ -163,6 +176,4 @@ I'm always open to connecting with developers, collaborating on innovative proje
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mohammadajazshah&label=Profile%20Views&color=blueviolet&style=flat)
 
-<p align="center">
-  <b>Building the Future, One Line of Code at a Time.</b>
-</p>
+**Building the Future, One Line of Code at a Time.**
